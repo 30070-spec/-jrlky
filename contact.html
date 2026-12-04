@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ติดต่อ | Portfolio ชวัลลักษณ์ บุญทอง</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>body{font-family:'Noto Sans Thai',sans-serif}</style>
+</head>
+<body class="bg-white text-slate-700 antialiased">
+
+  <!-- ================= NAVBAR (เหมือนกันทุกหน้า) ================= -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-blue-100">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-blue-800 text-lg">ชวัลลักษณ์ <span class="text-blue-500">Portfolio</span></a>
+      <ul class="hidden md:flex items-center gap-1 text-sm font-medium">
+        <li><a href="index.html" class="px-4 py-2 rounded-full text-slate-600 hover:bg-blue-50 hover:text-blue-700">หน้าแรก</a></li>
+        <li><a href="about.html" class="px-4 py-2 rounded-full text-slate-600 hover:bg-blue-50 hover:text-blue-700">เกี่ยวกับฉัน</a></li>
+        <li><a href="projects.html" class="px-4 py-2 rounded-full text-slate-600 hover:bg-blue-50 hover:text-blue-700">ผลงาน</a></li>
+        <li><a href="activities.html" class="px-4 py-2 rounded-full text-slate-600 hover:bg-blue-50 hover:text-blue-700">กิจกรรม/เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="px-4 py-2 rounded-full bg-blue-700 text-white">ติดต่อ</a></li>
+      </ul>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg text-blue-800 hover:bg-blue-50" aria-label="เมนู">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </nav>
+    <ul id="mobileMenu" class="hidden md:hidden border-t border-blue-100 bg-white px-4 py-3 space-y-1 text-sm font-medium">
+      <li><a href="index.html" class="block px-4 py-2 rounded-lg text-slate-600 hover:bg-blue-50">หน้าแรก</a></li>
+      <li><a href="about.html" class="block px-4 py-2 rounded-lg text-slate-600 hover:bg-blue-50">เกี่ยวกับฉัน</a></li>
+      <li><a href="projects.html" class="block px-4 py-2 rounded-lg text-slate-600 hover:bg-blue-50">ผลงาน</a></li>
+      <li><a href="activities.html" class="block px-4 py-2 rounded-lg text-slate-600 hover:bg-blue-50">กิจกรรม/เกียรติบัตร</a></li>
+      <li><a href="contact.html" class="block px-4 py-2 rounded-lg bg-blue-700 text-white">ติดต่อ</a></li>
+    </ul>
+  </header>
+
+  <main>
+    <!-- ================= แบนเนอร์ ================= -->
+    <section class="relative">
+      <!-- เปลี่ยนเป็นรูปแบนเนอร์หน้าติดต่อ: images/contact-banner.jpg -->
+      <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=1600&q=80" alt="แบนเนอร์ติดต่อ" class="w-full h-48 md:h-60 object-cover">
+      <div class="absolute inset-0 bg-blue-900/70 flex flex-col items-center justify-center text-white text-center px-4">
+        <h1 class="text-3xl md:text-4xl font-bold">ติดต่อฉัน</h1>
+        <p class="mt-2 text-blue-100">ยินดีตอบทุกคำถามเกี่ยวกับผลงานและ Portfolio</p>
+      </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-4 py-14 grid lg:grid-cols-2 gap-10">
+
+      <!-- ช่องทางติดต่อ -->
+      <div>
+        <h2 class="text-2xl font-bold text-blue-900">ช่องทางการติดต่อ</h2>
+        <ul class="mt-5 space-y-4">
+          <li class="flex items-center gap-4"><span class="w-11 h-11 rounded-full bg-blue-100 flex items-center justify-center text-xl">✉️</span>
+            <div><p class="text-xs text-slate-500">อีเมล</p><p class="font-semibold">chawanlak.b@example.com</p></div></li>
+          <li class="flex items-center gap-4"><span class="w-11 h-11 rounded-full bg-blue-100 flex items-center justify-center text-xl">📞</span>
+            <div><p class="text-xs text-slate-500">โทรศัพท์</p><p class="font-semibold">081-234-5678</p></div></li>
+          <li class="flex items-center gap-4"><span class="w-11 h-11 rounded-full bg-blue-100 flex items-center justify-center text-xl">💬</span>
+            <div><p class="text-xs text-slate-500">Line</p><p class="font-semibold">@chawanlak</p></div></li>
+          <li class="flex items-center gap-4"><span class="w-11 h-11 rounded-full bg-blue-100 flex items-center justify-center text-xl">📷</span>
+            <div><p class="text-xs text-slate-500">Instagram</p><p class="font-semibold">@chawanlak.b</p></div></li>
+        </ul>
+
+        <div class="mt-8 grid grid-cols-2 gap-5 max-w-sm">
+          <div class="text-center">
+            <!-- เปลี่ยนเป็น QR Code Line ของคุณ: images/qr-line.png -->
+            <img src="https://images.unsplash.com/photo-1595079676339-1534801ad6cf?auto=format&fit=crop&w=400&q=80" alt="QR Code Line" class="w-full aspect-square object-cover rounded-xl border border-blue-100">
+            <p class="text-xs text-slate-500 mt-2">QR Line (ตัวอย่าง)</p>
+          </div>
+          <div class="text-center">
+            <!-- เปลี่ยนเป็น QR Code Instagram ของคุณ: images/qr-instagram.png -->
+            <img src="https://images.unsplash.com/photo-1595079676339-1534801ad6cf?auto=format&fit=crop&w=400&q=80&sat=-100" alt="QR Code Instagram" class="w-full aspect-square object-cover rounded-xl border border-blue-100">
+            <p class="text-xs text-slate-500 mt-2">QR Instagram (ตัวอย่าง)</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ฟอร์ม -->
+      <div class="bg-blue-50 rounded-3xl p-6 md:p-8">
+        <h2 class="text-2xl font-bold text-blue-900">ส่งข้อความถึงฉัน</h2>
+        <!-- หมายเหตุ: ฟอร์มนี้ยังไม่ส่งข้อมูลจริง หากต้องการให้ส่งอีเมลได้ ให้ใส่บริการ เช่น Formspree ที่ action ของฟอร์ม -->
+        <form id="contactForm" class="mt-5 space-y-4">
+          <div>
+            <label for="name" class="block text-sm font-semibold mb-1">ชื่อ</label>
+            <input id="name" type="text" required class="w-full rounded-xl border border-blue-200 px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="ชื่อ-นามสกุล">
+          </div>
+          <div>
+            <label for="email" class="block text-sm font-semibold mb-1">อีเมล</label>
+            <input id="email" type="email" required class="w-full rounded-xl border border-blue-200 px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="you@example.com">
+          </div>
+          <div>
+            <label for="message" class="block text-sm font-semibold mb-1">ข้อความ</label>
+            <textarea id="message" rows="5" required class="w-full rounded-xl border border-blue-200 px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="พิมพ์ข้อความของคุณ..."></textarea>
+          </div>
+          <button type="submit" class="w-full py-3 rounded-full bg-blue-700 text-white font-semibold hover:bg-blue-800 transition">ส่งข้อความ</button>
+          <p id="formMsg" class="hidden text-center text-sm font-semibold text-green-600">ส่งข้อความเรียบร้อยแล้ว ขอบคุณที่ติดต่อมา</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER (เหมือนกันทุกหน้า) ================= -->
+  <footer class="bg-blue-950 text-blue-100 mt-8">
+    <div class="max-w-6xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-8 text-sm">
+      <div>
+        <p class="font-bold text-white text-lg">ชวัลลักษณ์ บุญทอง</p>
+        <p class="mt-2 text-blue-200">โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา<br>Portfolio สำหรับยื่นสมัครเข้าศึกษาต่อ TCAS</p>
+      </div>
+      <div>
+        <p class="font-semibold text-white mb-2">เมนู</p>
+        <ul class="space-y-1">
+          <li><a href="index.html" class="hover:text-white">หน้าแรก</a></li>
+          <li><a href="about.html" class="hover:text-white">เกี่ยวกับฉัน</a></li>
+          <li><a href="projects.html" class="hover:text-white">ผลงาน</a></li>
+          <li><a href="activities.html" class="hover:text-white">กิจกรรม/เกียรติบัตร</a></li>
+          <li><a href="contact.html" class="hover:text-white">ติดต่อ</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold text-white mb-2">ติดต่อ</p>
+        <p>chawanlak.b@example.com<br>081-234-5678</p>
+      </div>
+    </div>
+    <div class="border-t border-blue-900 text-center text-xs py-4 text-blue-300">© 2026 ชวัลลักษณ์ บุญทอง. All rights reserved.</div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', function () {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+    document.addEventListener('error', function (e) {
+      var t = e.target;
+      if (t.tagName === 'IMG' && !t.dataset.fallback) {
+        t.dataset.fallback = '1';
+        t.src = 'https://placehold.co/800x600/dbeafe/1e3a8a?text=Image';
+      }
+    }, true);
+
+    // ฟอร์ม (แสดงข้อความสำเร็จเท่านั้น ยังไม่ส่งข้อมูลจริง)
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      document.getElementById('formMsg').classList.remove('hidden');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
